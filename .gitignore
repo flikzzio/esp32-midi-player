@@ -1,0 +1,17 @@
+﻿# Build artifacts
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Secrets
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
